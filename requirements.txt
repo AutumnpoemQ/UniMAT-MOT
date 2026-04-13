@@ -1,0 +1,23 @@
+# Python 3.10 recommended
+
+# Deep learning
+torch>=2.0
+torchvision>=0.15
+
+# Numeric and image processing
+numpy>=1.23,<3
+opencv-python>=4.7
+Pillow>=9.0
+scipy>=1.9
+pandas>=1.5
+matplotlib>=3.5
+
+# Tracking evaluation and utilities
+motmetrics>=1.4
+trackeval
+tqdm>=4.64
+psutil>=5.9
+
+# DETR/COCO utilities used by common Deformable DETR codebases
+pycocotools>=2.0.7
+
